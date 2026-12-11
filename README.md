@@ -1,17 +1,45 @@
-# 🪆💫 About Me:
-I'm a Software Engineer in Test with a passion for automating software testing. My current focus is on developing high-quality Spring applications with React, and I'm always looking for ways to improve the testing process.<br><br>In addition to my current work, I'm also pursuing the AWS Developer Associate Certification to deepen my knowledge of cloud-based development and deployment. I believe that by staying up to date with the latest technologies and techniques, I can continue to deliver valuable software testing solutions.<br><br>If you have any questions about Test Automation in Java or want to discuss the latest trends in software testing, feel free to reach out!
+<div align="center">
+  <img src="./assets/profile-header.svg" alt="Semyon Komyagin — Chief Test Automation Engineer, focused on AI agent development" width="100%" />
+</div>
 
+## About
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/semyon-komyagin)
+I'm a **Chief Test Automation Engineer** with a strong engineering background and a clear next direction: **AI agent development**.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![ANDROID](https://img.shields.io/badge/android-%2320232a.svg?style=for-the-badge&logo=android&logoColor=%a4c639) ![IOS](https://img.shields.io/badge/IOS-%2320232a.svg?style=for-the-badge&logo=apple&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=komyagin&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=komyagin&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=komyagin&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+At work, I build test automation solutions with Java 21, Spring, JUnit, Selenide, and Rest Assured. In my personal projects, I use JavaScript, Playwright, and Python. Across all of it, I care about software that is reliable, maintainable, and thoughtfully tested.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=komyagin&theme=onedark&no-frame=false&no-bg=true&margin-w=4)
+## Current focus
 
+> **AI agent development is where my main energy is now.** I'm exploring and building agents that can help solve engineering problems, automate complex workflows, and expand what's possible in software development and testing.
+
+My background in quality engineering gives me a practical perspective on agentic systems: promising capabilities matter, but so do reliability, observability, and predictable behavior.
+
+## What I bring
+
+- **Quality engineering** — designing maintainable test automation for UI and API layers, with fast and useful feedback.
+- **Agentic thinking** — exploring how AI agents and tool-using workflows can augment engineering work.
+- **Product mindset** — looking beyond individual scripts and frameworks to the complete development experience.
+
+## Technology
+
+| Context | Tools and technologies |
+| --- | --- |
+| **At work** | Java 21, Spring, JUnit, Selenide, Rest Assured |
+| **Personal projects** | JavaScript, Playwright, Python |
+| **Engineering focus** | Test automation, API testing, UI testing, quality engineering |
+| **Current direction** | AI agents, agentic workflows, AI-assisted software development |
+
+## Selected public projects
+
+| Project | Description |
+| --- | --- |
+| [**kindleExport**](https://github.com/komyagin/kindleExport) | Java utility for exporting vocabulary from the Kindle Vocabulary Builder database. |
+| [**Store**](https://github.com/komyagin/Store) | Full-stack shopping website built with Java and Spring Boot. |
+| [**natours**](https://github.com/komyagin/natours) | JavaScript web application built as a practical Node.js project. |
+| [**how-node-works**](https://github.com/komyagin/how-node-works) | Experiments and notes exploring how Node.js works under the hood. |
+
+## Let's connect
+
+I'm always glad to discuss AI agents, test automation, software engineering, and interesting product ideas.
+
+**[LinkedIn](https://linkedin.com/in/semyon-komyagin) · [Personal website](https://komyagin.github.io)**
