@@ -41,9 +41,10 @@ My background in quality engineering gives me a practical perspective on agentic
 | Project | Description |
 | --- | --- |
 | [**kindleExport**](https://github.com/komyagin/kindleExport) | Java utility for exporting vocabulary from the Kindle Vocabulary Builder database. |
-| [**Store**](https://github.com/komyagin/Store) | Full-stack shopping website built with Java and Spring Boot. |
-| [**natours**](https://github.com/komyagin/natours) | JavaScript web application built as a practical Node.js project. |
-| [**how-node-works**](https://github.com/komyagin/how-node-works) | Experiments and notes exploring how Node.js works under the hood. |
+| [**natours**](https://github.com/komyagin/natours) | Node.js/Express travel app — MongoDB, Stripe, JWT auth, covered by unit and end-to-end tests on CI. |
+| [**webapp**](https://github.com/komyagin/webapp) | CRUD web application from the Java test-automation bootcamp, kept as a practice target for UI tests. |
+| [**TestJobs**](https://github.com/komyagin/TestJobs) | The teacher side of that bootcamp: students submit homework as pull requests, per-homework Maven profiles run the checks and publish Allure reports. |
+| [**SemyonKomyagin**](https://github.com/komyagin/SemyonKomyagin) | My own homework from the same course, written as a student — nine assignments, from TestNG basics to a small framework with BDD and API layers. |
 
 ## Let's connect
 
