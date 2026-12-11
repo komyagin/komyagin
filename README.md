@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="./assets/profile-header.svg" alt="Semyon Komyagin — Chief Test Automation Engineer, focused on AI agent development" width="100%" />
+  <img src="./assets/profile-header.svg" alt="Semyon Komyagin — Chief Test Automation Engineer, focused on software development, business value, and AI agents" width="100%" />
 </div>
 
 ## About
 
-I'm a **Chief Test Automation Engineer** with a strong engineering background and a clear next direction: **AI agent development**.
+I'm a **software engineer and Chief Test Automation Engineer**. **Software development is my primary focus**, **AI agent development** is my main direction, and quality engineering is the foundation I build on.
 
-At work, I build test automation solutions with Java 21, Spring, JUnit, Selenide, and Rest Assured. In my personal projects, I use JavaScript, Playwright, and Python. Across all of it, I care about software that is reliable, maintainable, and thoughtfully tested.
+At work, **business value always comes first**. I build test automation solutions with Java 21, Spring, JUnit, Selenide, and Rest Assured. In my personal projects, I use JavaScript, Playwright, and Python. Across all of it, I care about software that creates meaningful outcomes and remains reliable, maintainable, and thoughtfully tested.
 
 ## Current focus
 
@@ -16,9 +16,16 @@ My background in quality engineering gives me a practical perspective on agentic
 
 ## What I bring
 
+- **Business value first** — putting meaningful outcomes before tools, frameworks, and technical novelty.
+- **Software development** — building practical solutions that serve the product and the business.
 - **Quality engineering** — designing maintainable test automation for UI and API layers, with fast and useful feedback.
 - **Agentic thinking** — exploring how AI agents and tool-using workflows can augment engineering work.
-- **Product mindset** — looking beyond individual scripts and frameworks to the complete development experience.
+
+## Impact & leadership
+
+- **EPAM Impact** — received the EPAM Impact award for my work at EPAM.
+- **TOP-1000** — received a TOP-1000 award at my current workplace.
+- **Tech Orda, Kazakhstan** — led test automation training for students at EPAM through the Tech Orda program in Kazakhstan.
 
 ## Technology
 
@@ -26,7 +33,7 @@ My background in quality engineering gives me a practical perspective on agentic
 | --- | --- |
 | **At work** | Java 21, Spring, JUnit, Selenide, Rest Assured |
 | **Personal projects** | JavaScript, Playwright, Python |
-| **Engineering focus** | Test automation, API testing, UI testing, quality engineering |
+| **Engineering focus** | Software development, AI agent development, quality engineering, test automation |
 | **Current direction** | AI agents, agentic workflows, AI-assisted software development |
 
 ## Selected public projects
