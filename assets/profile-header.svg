@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Semyon Komyagin — Software Engineer</title>
+  <desc id="desc">Dark blue profile banner with a subtle grid and green accents.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.58" stop-color="#111c2e"/>
+      <stop offset="1" stop-color="#12372f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1040 32) rotate(135) scale(520 420)">
+      <stop stop-color="#3fb950" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8b949e" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#3fb950"/>
+      <stop offset="1" stop-color="#58a6ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow)"/>
+
+  <circle cx="1040" cy="86" r="150" fill="none" stroke="#58a6ff" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="1040" cy="86" r="106" fill="none" stroke="#3fb950" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="1040" cy="86" r="7" fill="#3fb950"/>
+  <path d="M890 86h300M1040 -64v300" stroke="#8b949e" stroke-opacity="0.1"/>
+
+  <rect x="72" y="68" width="5" height="184" rx="2.5" fill="url(#accent)"/>
+  <text x="108" y="96" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="3">HELLO, WORLD</text>
+  <text x="104" y="166" fill="#f0f6fc" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="58" font-weight="700" letter-spacing="-1.5">Semyon Komyagin</text>
+  <text x="108" y="213" fill="#c9d1d9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="27" font-weight="400">Software Engineer</text>
+  <text x="108" y="252" fill="#8b949e" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20">Building useful software. Engineering for quality.</text>
+
+  <rect x="906" y="238" width="224" height="38" rx="19" fill="#0d1117" fill-opacity="0.66" stroke="#30363d"/>
+  <circle cx="930" cy="257" r="5" fill="#3fb950"/>
+  <text x="946" y="263" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">build · test · improve</text>
+</svg>
