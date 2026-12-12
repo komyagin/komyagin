@@ -4,7 +4,7 @@
 
 ## About
 
-I'm a **software engineer and Principal Software Test Automation Engineer**. **Software development is my primary focus**, **AI agent development** is my main direction, and quality engineering is the foundation I build on.
+I'm a **Software Engineer and Principal Software Test Automation Engineer**. **Software development is my primary focus**, **AI agent development** is my main direction, and quality engineering is the foundation I build on.
 
 At work, **business value always comes first**. I build test automation solutions with Java 21, Spring, JUnit, Selenide, and Rest Assured. In my personal projects, I use JavaScript, Playwright, and Python. Across all of it, I care about software that creates meaningful outcomes and remains reliable, maintainable, and thoughtfully tested.
 
